@@ -1,0 +1,19 @@
+{
+	"servers": {
+		"atlassian-mcp-server": {
+			"url": "https://mcp.atlassian.com/v1/sse",
+			"type": "http"
+		},
+    "confluence-mcp": {
+      "command": "node",
+      "args": ["<ABSOLUTE_PATH>/ConfluMCPSample/build/index.js"],
+      "env": {
+        "CONFLUENCE_BASE_URL": "https://your-domain.atlassian.net/wiki",
+        "CONFLUENCE_EMAIL": "you@example.com",
+        "CONFLUENCE_API_TOKEN": "xxxx",
+        "CONFLUENCE_BODY_MAX_CHARS": "20000"
+      }
+    }
+	},
+	"inputs": []
+}
